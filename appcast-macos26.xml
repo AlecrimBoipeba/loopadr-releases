@@ -3,13 +3,13 @@
   <channel>
     <title>K Dubbing Tools</title>
     <item>
-      <title>K Dubbing Tools 5.113</title>
-      <pubDate>Mon, 16 Nov 2026 09:19:16 +0100</pubDate>
-      <sparkle:version>202611160310</sparkle:version>
-      <sparkle:shortVersionString>5.113</sparkle:shortVersionString>
+      <title>K Dubbing Tools 5.114</title>
+      <pubDate>Wed, 09 Dec 2026 08:23:53 +0100</pubDate>
+      <sparkle:version>202612090716</sparkle:version>
+      <sparkle:shortVersionString>5.114</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>L'app ora si chiama K Dubbing Tools (menu, finestre, manuale, DMG, Stream Deck).</li><li>Al primo avvio la cartella dei dati trasloca da sola; i progetti nuovi sono .kdubbing, i vecchi .sottotitoli si aprono come prima.</li><li>Dopo l'aggiornamento una finestra propone «Rinomina…»: premete «Consenti» e l'app riparte col nome nuovo.</li></ul>]]></description>
-      <enclosure url="https://github.com/AlecrimBoipeba/loopadr-releases/releases/download/v5.113/K-Dubbing-Tools-5.113.dmg" length="84469746" type="application/octet-stream" sparkle:edSignature="lCBvOLq9p6kLGQHdD40MW20IDUpSQWo35NJK3bMUoqJGSZO9SNyuTBMv45plko3GMTFFDq1igGm9wjBXn9HqDQ=="/>
+      <description><![CDATA[<ul><li>Tempi scritti a 23,976 e 29,97 convertiti in secondi veri: allineamento, tempi dal copione e riconforma più precisi</li><li>File Word, Excel e sottotitoli letti in modo più sicuro (archivi danneggiati o enormi, codifiche, a capo)</li><li>Revisione del copione e riconforma più affidabili sulle intestazioni e sulle battute ai bordi</li><li>I lavori in sottofondo si fermano quando chiudi il progetto; Annulla ferma davvero l'attesa</li><li>Correzioni minori dalla revisione completa del codice</li></ul>]]></description>
+      <enclosure url="https://github.com/AlecrimBoipeba/loopadr-releases/releases/download/v5.114/K-Dubbing-Tools-5.114.dmg" length="84565264" type="application/octet-stream" sparkle:edSignature="LxNDQG4kKQwBUnfsmuyc1gHiC1WDWLPoN2zrXBUl5HE7edYahbNmO5Cm+gMGQM7fV++uU34+SSdKGHC+h7J+Cw=="/>
     </item>
   </channel>
 </rss>
