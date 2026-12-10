@@ -3,13 +3,13 @@
   <channel>
     <title>K Dubbing Tools</title>
     <item>
-      <title>K Dubbing Tools 5.114</title>
-      <pubDate>Wed, 09 Dec 2026 08:23:53 +0100</pubDate>
-      <sparkle:version>202612090716</sparkle:version>
-      <sparkle:shortVersionString>5.114</sparkle:shortVersionString>
+      <title>K Dubbing Tools 5.115</title>
+      <pubDate>Thu, 10 Dec 2026 21:12:44 +0100</pubDate>
+      <sparkle:version>202612102039</sparkle:version>
+      <sparkle:shortVersionString>5.115</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Tempi scritti a 23,976 e 29,97 convertiti in secondi veri: allineamento, tempi dal copione e riconforma più precisi</li><li>File Word, Excel e sottotitoli letti in modo più sicuro (archivi danneggiati o enormi, codifiche, a capo)</li><li>Revisione del copione e riconforma più affidabili sulle intestazioni e sulle battute ai bordi</li><li>I lavori in sottofondo si fermano quando chiudi il progetto; Annulla ferma davvero l'attesa</li><li>Correzioni minori dalla revisione completa del codice</li></ul>]]></description>
-      <enclosure url="https://github.com/AlecrimBoipeba/loopadr-releases/releases/download/v5.114/K-Dubbing-Tools-5.114.dmg" length="84565264" type="application/octet-stream" sparkle:edSignature="LxNDQG4kKQwBUnfsmuyc1gHiC1WDWLPoN2zrXBUl5HE7edYahbNmO5Cm+gMGQM7fV++uU34+SSdKGHC+h7J+Cw=="/>
+      <description><![CDATA[<ul><li>Finestra più veloce: video con sottotitoli SDH, Vista tempo, ricerca e progetti recenti</li><li>Copioni lunghi e scansioni letti in sottofondo, con barra delle pagine e Annulla</li><li>Appaiamento fra rulli molto più rapido; Annulla (⌘Z) usa molta meno memoria</li><li>Allinea e riconforma si fermano davvero con Annulla</li><li>Errori che ora si vedono: battute non tradotte, export non riusciti, rulli saltati, progetto non salvato</li><li>Comandi kdubbing:// da Safari o da altre app chiedono conferma; dallo Stream Deck no</li></ul>]]></description>
+      <enclosure url="https://github.com/AlecrimBoipeba/loopadr-releases/releases/download/v5.115/K-Dubbing-Tools-5.115.dmg" length="84754493" type="application/octet-stream" sparkle:edSignature="epddmnUmRCdzWqcTRDByo+OZ9EU1/wRRg4Ax/ID1vU9Bn6lxIYN0K7rE/5MqqKRUVzBuQi4X+XCIA4Y05LApAg=="/>
     </item>
   </channel>
 </rss>
