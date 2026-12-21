@@ -3,13 +3,13 @@
   <channel>
     <title>K Dubbing Tools</title>
     <item>
-      <title>K Dubbing Tools 5.116</title>
-      <pubDate>Sat, 19 Dec 2026 00:03:52 +0100</pubDate>
-      <sparkle:version>202612182247</sparkle:version>
-      <sparkle:shortVersionString>5.116</sparkle:shortVersionString>
+      <title>K Dubbing Tools 5.117</title>
+      <pubDate>Mon, 21 Dec 2026 20:27:10 +0100</pubDate>
+      <sparkle:version>202612211932</sparkle:version>
+      <sparkle:shortVersionString>5.117</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Lista del copione e Vista tempo si usano anche con la tastiera: ⌥⌘↓/⌥⌘↑ scelgono la battuta, ⌘Invio apre il testo</li><li>VoiceOver legge le righe della lista, le barre della Vista tempo e le maniglie, con le azioni per modificarle</li><li>Il provvisorio si riconosce anche senza colori: sottolineatura a puntini oltre all'arancio</li><li>Prove più severe e riordino interno del codice: nell'uso non cambia niente</li></ul>]]></description>
-      <enclosure url="https://github.com/AlecrimBoipeba/loopadr-releases/releases/download/v5.116/K-Dubbing-Tools-5.116.dmg" length="84891954" type="application/octet-stream" sparkle:edSignature="pRtyTm9ooJ9QoIX/PJqC7ogAoB60poP31LHU8jTj3Vrz6eEeLD88QeK3xrHlg2SnREJBmSDGxYy8oKULW2QnDQ=="/>
+      <description><![CDATA[<ul><li>Riordino interno: il file centrale passa da 3133 a 988 righe, nessuna novità nell'uso</li></ul>]]></description>
+      <enclosure url="https://github.com/AlecrimBoipeba/loopadr-releases/releases/download/v5.117/K-Dubbing-Tools-5.117.dmg" length="84881166" type="application/octet-stream" sparkle:edSignature="AsGdadKAb2shQ/CCejQqhlO9D3hzGtTb+l5FhOCqXm+YhcweWHjvirmqWEAmC0zrgmCuCjeAph9EY8Yc2nJ6DQ=="/>
     </item>
   </channel>
 </rss>
